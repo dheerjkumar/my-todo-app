@@ -1,0 +1,109 @@
+/* Main Container */
+.App {
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+h1 {
+  color: #1a73e8;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+/* Input Area */
+.input-section {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+input {
+  padding: 12px 20px;
+  width: 320px;
+  border: 2px solid #dfe1e5;
+  border-radius: 24px; /* Rounded pill shape */
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+}
+
+button {
+  padding: 12px 25px;
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 24px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #1557b0;
+  transform: translateY(-2px);
+}
+
+/* List Items */
+ul {
+  list-style-type: none;
+  padding: 0;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+li {
+  background: white;
+  margin-bottom: 12px;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.delete-btn {
+  background-color: #d93025;
+  padding: 6px 15px;
+  font-size: 14px;
+}
+
+.delete-btn:hover {
+  background-color: #a50e0e;
+}
+/* ... keep previous styles ... */
+
+li span {
+  cursor: pointer;
+  flex: 1;
+  text-align: left;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.actions {
+  display: flex;
+  gap: 5px;
+}
+
+.edit-input {
+  width: 60%;
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid #3498db;
+}
+
+.edit-btn { background-color: #f39c12; padding: 5px 10px; font-size: 12px; }
+.save-btn { background-color: #27ae60; padding: 5px 10px; font-size: 12px; }
